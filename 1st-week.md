@@ -97,7 +97,7 @@ InputManager から入力を取得し、それに応じた速度ベクトルを 
 
 # プレイヤーをアニメーションさせる
 
-1. 新規に Animator Controller を作り、以下の設定をする
+1. 新規に Animator Controller アセットを作り、以下の設定をする
    1. Player という名前に変える
    2. Animator ウィンドウを右クリックして新しく State を作り、名前を Default にする
    3. Default ステートの Motion に PlayerDefault を割り当てる
