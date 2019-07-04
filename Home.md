@@ -11,4 +11,5 @@
 
 - [完成プロジェクトアセット: Space Shooter Tutorial](https://assetstore.unity.com/packages/essentials/tutorial-projects/space-shooter-tutorial-legacy-13866)
 - [Unity チュートリアル: 2Dシューティングゲーム](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki)
+- [完成プロジェクトアセット: 2D Scrolling Shooter](https://assetstore.unity.com/packages/templates/2d-scrolling-shooter-80403)
 - ほか、2D シューティング Unity で検索するとたくさん見つかります
