@@ -41,7 +41,7 @@
 1. Player オブジェクトにトリガーを設定し、適当に調整する
    - 設定例:
       ![image](https://user-images.githubusercontent.com/4126881/61315110-04e17f00-a839-11e9-8b68-c0c0307ac477.png)
-2. 全ての敵のプレハブに Enemy というタグを作って割り当てる (case-sensitive)
+2. <u>全ての</u>敵のプレハブに Enemy というタグを作って割り当てる (case-sensitive)
 3. 敵の弾のプレハブに EnemyBullet というタグを作って割り当てる (case-sensitive)
    - ![image](https://user-images.githubusercontent.com/4126881/61315371-94872d80-a839-11e9-9ba7-a36f55720bfd.png)
    -  ![image](https://user-images.githubusercontent.com/4126881/61315535-ef208980-a839-11e9-8308-c739402f8546.png) ![image](https://user-images.githubusercontent.com/4126881/61315639-2b53ea00-a83a-11e9-81f8-e9c9d6e3c54a.png)
