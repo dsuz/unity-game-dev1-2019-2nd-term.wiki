@@ -89,7 +89,7 @@ Unity には Layer とレイヤーベースの衝突検出という機能があ�
 以前の授業で Object Destroyer コンポーネントを使って「画面外に出たオブジェクトを破棄する」機能を作ったが、その機能では「上の方に消えていったオブジェクト」を破棄できないため修正する。
 
 1. 画面を覆うようにトリガーを設定し、Destroyer Controller コンポーネントを追加する
-   - ![image](C:\Users\dsuzuki\AppData\Roaming\Typora\typora-user-images\1563889480263.png)
+   - ![image](https://user-images.githubusercontent.com/4126881/61720259-65287180-ada1-11e9-8409-53b92d890ca0.png)
 2. 以前に作った Object Destroyer コンポーネントを追加したオブジェクトは削除する
 3. シーンを実行し、画面外に出たオブジェクトが破棄されることを確認する
 
