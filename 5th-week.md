@@ -103,7 +103,7 @@ Unity には Layer とレイヤーベースの衝突検出という機能があ�
 
 ## ヒント
 
-以下のように、PlayerController に無敵モードかどうかを判定する。
+以下のように、PlayerController に無敵モードかどうかを判定するためのメンバ変数を追加する。
 
 ```c#
 public class PlayerController : MonoBehaviour
