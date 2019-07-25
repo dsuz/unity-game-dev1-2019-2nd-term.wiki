@@ -99,9 +99,11 @@ Unity には Layer とレイヤーベースの衝突検出という機能があ�
 
 # 課題
 
-テストプレイ用に無敵モードを実装せよ。
+## 課題 1
 
-## ヒント
+テストプレイ用に無敵モード (God Mode) を実装せよ。
+
+### ヒント
 
 以下のように、PlayerController に無敵モードかどうかを判定するためのメンバ変数を追加する。
 
@@ -125,3 +127,11 @@ public class PlayerController : MonoBehaviour
 ```
 
 無敵モードが有効である時は、敵に当たってもやられる処理が実行されないように処理を変更すればよい。
+
+## 課題 2
+
+キャラクターのスプライトやアニメーションの差し替えを練習しましょう。素材は好きなものを使ってよいのですが、以下にいくつか挙げておきます。
+
+- [Basic Pixel Art for Retro 2D Shooter](https://assetstore.unity.com/packages/2d/characters/basic-pixel-art-for-retro-2d-shooter-38653)
+- [Spaceship@OpenGameArt.org]([https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=spaceship&name=&field_art_type_tid%5B%5D=9&sort_by=score&sort_order=DESC&items_per_page=24&Collection=](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=spaceship&name=&field_art_type_tid[]=9&sort_by=score&sort_order=DESC&items_per_page=24&Collection=))
+- [Explosion@OpenGameArt.org]([https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=explosion&name=&field_art_type_tid%5B%5D=9&sort_by=score&sort_order=DESC&items_per_page=24&Collection=](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=explosion&name=&field_art_type_tid[]=9&sort_by=score&sort_order=DESC&items_per_page=24&Collection=))
