@@ -56,6 +56,37 @@
 3. 同じプレハブで、Transition Type を Different Zone にすることで、別のシーン (Zone) にワープさせることができる
    - 別のシーンにワープする時は、Build Settings の Scenes In Build にそのシーンを追加しておくこと
 
+# スイッチ (PressurePad) を踏んだらドアが開く
+
+何かをすることで（イベントを起こすことで）ドアが開く、というギミックを作ることができる。
+
+1. 次の２つのプレハブをシーンに配置する
+   - /Assets/2DGamekit/Prefabs/Interactable/Door
+   - /Assets/2DGamekit/Prefabs/Interactable/PressurePad
+2. PressurePad と Door を以下のように関連付ける
+   - ![image](https://user-images.githubusercontent.com/4126881/60671897-1cbb1980-9eaf-11e9-9ee4-12d4db8af27d.png)
+3. シーンを実行して「スイッチを踏んだらドアが開く」ことを確認する
+
+## 参照
+
+- [イベントで扉を開く](https://unity3d.com/jp/learn/tutorials/projects/2d-game-kit/opening-door-events?playlist=50641)
+- [Pressure Pad（感圧パッド）](https://unity3d.com/jp/learn/tutorials/projects/2d-game-kit/pressure-pad)
+
+## ポイント
+
+1. ドアを開けるのに、Animator.Play と State を指定していることに着目する
+
+   - つまり、対象オブジェクトの Animator Controller を確認すると、ドアを閉じる State があり、それを指定すればドアを閉じることができる
+
+2. PressurePad の以下の設定で、上に載っているものの数や重さでスイッチを入れることができる
+
+   - Activation Type: Item Count/Item Mass - 上に載っているアイテムの数でスイッチが入るのか、重さで入るのか
+   - Required Count/Mass - スイッチを入れるために必要なアイテムの数/重さ
+
+3. トリガーとして /Assets/2DGamekit/Prefabs/Interactable/SingleUseSwitch, ReusableSwitch プレハブを以下のように設定して使うこともできる
+
+   - ![image](https://user-images.githubusercontent.com/4126881/60672281-eb8f1900-9eaf-11e9-98a7-c1c5b84d2666.png)
+
 # 参考
 
 - [2D Game Kit チュートリアル（日本語）](https://unity3d.com/jp/learn/tutorials/s/2d-game-kit)
