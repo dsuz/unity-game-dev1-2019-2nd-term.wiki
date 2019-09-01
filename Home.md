@@ -6,7 +6,7 @@
 * [[4th week]] ゲームループを作る・スクロール処理
 * [[5th week]] 演出を作る
 * [[6th week]] 2D Game Kit
-* [[7th week]] ブラッシュアップ
+* [[7th week]] Cinemachine, switch ステートメント, enum（列挙型）
 
 **同様のテーマ（2D シューティング）を扱っているコンテンツ**
 
